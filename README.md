@@ -19,3 +19,5 @@ python3 main.py
 
 Entry for the [make.fun competition](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b).
 Licensed under the MIT License; see [LICENSE](LICENSE).
+
+Built and submitted in one scheduled make.fun run.
